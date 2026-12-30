@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Papeles de la Memoria</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Un padre secuestrado con su familia arma, desde la cárcel, una red clandestina de cartas en papel de cigarrillo. Documental, 68 minutos.">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:dark;--n:#000;--c:#bbc0c4;--r:#636e88;--h:#c2b9ac;--b:#fff;--g:#bbc0c4;--cl:#d5d4d1;--pz:#5d6870;--no:#353948}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--n);color:var(--b);font:400 17px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}ul{list-style:none}
+h2{font-size:clamp(44px,7.4vw,104px);line-height:.9;font-weight:850;font-stretch:62%;text-wrap:balance}
+h3{font-size:clamp(24px,2.6vw,34px);line-height:1;font-weight:800;font-stretch:66%}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--h);outline-offset:3px}
+.w{width:min(1320px,100% - max(40px,8vw));margin-inline:auto}
+section{padding-block:clamp(64px,9vw,136px)}
+.bt{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--c);color:#000;font:700 17px/1.1 Archivo,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.bt:hover{background:var(--b)}.bt.l{background:none;color:var(--b);box-shadow:inset 0 0 0 2px var(--b)}.bt.l:hover{background:var(--b);color:#000}
+.puntos{position:relative}.puntos::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,#000 32%,transparent 34%) 0 0/7px 7px;-webkit-mask:linear-gradient(100deg,transparent 62%,#000);mask:linear-gradient(100deg,transparent 62%,#000);opacity:.28}
+/* menú */
+header{position:sticky;top:0;z-index:5;background:#000;border-bottom:1px solid #353948}
+header .w{display:flex;align-items:center;gap:26px;min-height:64px}
+header img{height:38px;width:auto}header a:first-child{margin-right:auto}
+header a{text-decoration:none;font-weight:600;font-size:16px;min-height:44px;display:inline-flex;align-items:center}header nav{display:flex;gap:26px}header nav a:hover{color:var(--c)}
+header .bt{min-height:44px;padding:0 18px;color:#000}
+/* portada */
+.hero{padding:0;position:relative;min-height:calc(100svh - 65px);display:flex;flex-direction:column;justify-content:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.hero::before{content:"";position:absolute;inset:38% 0 0;z-index:1;background:linear-gradient(transparent,#000 62%)}
+.hero .w{position:relative;z-index:2;padding-block:0 clamp(32px,4.5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.hero h1 img{width:100%;max-width:600px}
+.hero p{font-size:clamp(20px,1.9vw,26px);line-height:1.3;font-weight:500;text-wrap:pretty}.hero .m{font-size:16px;color:var(--g);margin-top:12px;font-weight:400}
+.fila{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+/* tráiler */
+.tr{padding-top:clamp(40px,5vw,72px)}
+.play{position:relative;display:block;color:#fff;text-decoration:none;overflow:hidden}.play img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.play span{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:16px;background:var(--cl);color:#000;padding:16px 28px 16px 20px;font:800 clamp(26px,3.4vw,46px)/1 Archivo,Arial;font-stretch:64%}
+.play:hover span{background:var(--b)}
+.clips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#353948;border-block:1px solid #353948}
+.clips a{background:#000;padding:18px 14px 18px 0;text-decoration:none;font-weight:600;line-height:1.25}.clips a+a{padding-left:16px}.clips a:hover{color:var(--c)}.clips small{display:block;font-size:15px;font-weight:400;color:var(--g)}
+/* película */
+.dos{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);align-items:start}
+.gr{font-size:clamp(21px,2vw,27px);line-height:1.38;text-wrap:pretty}
+details{margin-top:24px;border-top:2px solid var(--c)}summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:50px}details p{color:#e0e0e3;max-width:66ch;margin-bottom:14px}
+.fi{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:0 18px}.fi>*{padding:9px 0;border-top:1px solid #353948;line-height:1.35}.fi dt{color:var(--g)}.fi dd{font-weight:600}
+/* papeles */
+.pa{background:var(--c) url(img/hormigon.jpg) 0 0/700px;color:#000;overflow:hidden}
+.pa .gr{max-width:34em;margin-top:26px}
+.vuelta{perspective:1800px;background:none;border:0;padding:0;width:100%;cursor:pointer;display:block;color:inherit;font:inherit;text-align:left}
+.hoja{display:grid;transition:transform .8s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d;transform:rotate(-1.6deg)}
+.hoja img{grid-area:1/1;width:100%;aspect-ratio:1.643;object-fit:cover;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:10px 14px 0 #0003}
+.hoja img+img{transform:rotateY(180deg)}[aria-pressed=true] .hoja{transform:rotate(1.2deg) rotateY(180deg)}
+.pp{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,5vw,80px);align-items:center;margin-top:clamp(40px,5vw,72px)}
+.pp .bt,.pa .n .bt{background:#000;color:#fff}.pp .bt:hover,.pa .n .bt:hover{background:#fff;color:#000}.pp p{margin:14px 0 22px}
+.como{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:clamp(52px,6vw,88px);border-top:3px solid #000;padding-top:22px}.como p{margin-top:10px}
+.n{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:clamp(52px,6vw,88px) 0 22px}.n div{display:flex;gap:8px}.n .bt{width:50px;padding:0;justify-content:center;font-size:22px}
+.tira{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(20px,4vw,(100vw - 1320px)/2) 24px;scroll-padding-inline:max(20px,4vw,(100vw - 1320px)/2);scrollbar-color:#000 transparent}
+.tira figure{flex:none;scroll-snap-align:start;width:min(78vw,620px)}.tira .z img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.z{display:block;background:none;border:0;padding:0;cursor:zoom-in;width:100%;color:inherit}
+figcaption{margin-top:10px;font-size:15px;line-height:1.4}
+blockquote{font-size:clamp(34px,5.4vw,76px);line-height:.98;font-weight:800;font-stretch:64%;text-wrap:balance}
+.ci{background:var(--pz);color:#fff}.ci p{margin-top:22px}
+/* historia */
+.hi{padding-bottom:0}.hi ol{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:0}
+.es{position:relative}.es+.es{margin-top:clamp(48px,7vw,104px)}.es img{width:100%}
+.es div{background:#000;position:relative;width:min(620px,88%);margin-top:clamp(-120px,-8vw,-24px);padding:22px 28px 0 0}.es:nth-child(even) div{margin-left:auto;padding:22px 0 0 28px}
+.es h3{color:var(--c);font-size:clamp(30px,3.8vw,52px)}.es p{margin-top:10px;font-size:18px}
+.li{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(56px,7vw,104px);padding:24px 0 clamp(64px,9vw,136px);border-top:3px solid var(--h)}.li h3{color:var(--h);margin-bottom:8px}
+/* galería */
+.ga{padding-top:0}.mo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;margin-top:36px}.mo .z{grid-column:span 4}.mo .z img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover}.mo .a{grid-column:span 8;grid-row:span 2}.mo .a img{aspect-ratio:auto}.mo .m{grid-column:span 6}
+/* equipo */
+.eq{background:var(--h);color:#000}.eq ul{margin-top:40px;border-top:3px solid #000}.eq li{border-bottom:1px solid #0006}.eq h3{font-size:clamp(28px,3.4vw,46px)}
+.eq details{margin:0;border:0}.eq summary,.fr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr) 24px;gap:4px 32px;align-items:center;padding:16px 0;list-style:none;font-weight:400}.eq summary::-webkit-details-marker{display:none}
+.eq summary:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}.eq summary:focus-visible{outline-color:#000}
+.eq i{width:22px;height:22px;background:linear-gradient(#000 0 0) 50%/100% 3px no-repeat,linear-gradient(#000 0 0) 50%/3px 100% no-repeat}.eq [open] i{background-size:100% 3px,0 0}
+.eq details p{color:#000;max-width:none;margin:0;padding:0 56px 22px calc((100% - 88px)*5/12 + 32px)}
+.eqr{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px 32px;margin-top:34px}.eqr dd{font-weight:700}
+/* recorrido y prensa */
+.re{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px)}.re h2{font-size:clamp(40px,5vw,72px);margin-bottom:28px}.re li{padding:16px 0;border-top:1px solid #353948}.re li strong{display:block;color:var(--c)}.re li a{display:block;text-decoration:none}.re li a:hover{text-decoration:underline}
+/* kit */
+.ki{background:var(--r);color:#fff}.ki .dos{align-items:center;grid-template-columns:minmax(0,8fr) minmax(0,4fr)}.ki ul{margin-top:32px;border-top:3px solid #fff}.ki li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:13px 0;border-bottom:1px solid #fff8}.ki li b{font-size:20px}.ki .w{position:relative;z-index:1}.ki .z{transform:rotate(2deg)}.ki .z img{box-shadow:12px 14px 0 #0004}
+.co{background:var(--no)}.co h2{color:var(--cl)}.co .dos{margin-top:32px}.co .bt{margin-top:20px}
+footer{border-top:1px solid #353948;padding:32px 0 48px;color:var(--g);font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:center;justify-content:space-between}footer img{height:56px}footer p{max-width:62ch}
+dialog{border:0;padding:0;background:none;color:#fff;max-width:min(1500px,96vw);max-height:96vh;margin:auto}dialog::backdrop{background:#000e}dialog img{max-height:82vh;width:auto;margin:auto}dialog p{padding:12px 0;font-size:16px}dialog form{position:sticky;top:0;text-align:right;padding-bottom:8px}
+@media(max-width:900px){
+header nav{display:none}.hero .w,.dos,.ki .dos,.pp,.re{grid-template-columns:minmax(0,1fr)}
+.hero{min-height:0;padding-top:58vw}.hero>img{height:auto;aspect-ratio:1.12;object-position:58% 0}.hero::before{inset:40vw 0 auto;height:44vw}
+.clips{grid-template-columns:repeat(2,minmax(0,1fr))}.clips a,.clips a+a{padding:14px 12px}.clips a:first-child{grid-column:span 2}.play img{aspect-ratio:4/3}
+.como,.li{grid-template-columns:minmax(0,1fr)}.li{gap:26px}.eq summary,.fr{grid-template-columns:minmax(0,1fr) 24px}.eq strong{grid-row:2}.eq i{grid-area:1/2/3/3}.eq details p{padding:0 40px 20px 0}
+.mo .z,.mo .m{grid-column:span 6}.mo .a{grid-column:span 12}.ki .z{max-width:300px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="#inicio"><img src="img/logo.svg" alt="Papeles de la Memoria, inicio" width="63" height="38"></a>
+<nav aria-label="Principal"><a href="#trailer">Tráiler</a><a href="#pelicula">La película</a><a href="#papeles">Los papeles</a><a href="#historia">La historia</a><a href="#prensa">Prensa</a><a href="#contacto">Contacto</a></nav>
+<a class="bt" href="#kit">Kit de prensa</a></div></header>
+<main>
+<section class="hero" id="inicio"><img src="img/falcon.jpg" alt="Ilustración: una familia con los ojos vendados, vista desde atrás, dentro de un auto de noche" fetchpriority="high">
+<div class="w"><h1><img src="img/logo.svg" alt="Papeles de la Memoria" width="600" height="361"></h1>
+<div><p>Un padre secuestrado con su familia arma, desde la cárcel, una red clandestina de cartas en papel de cigarrillo.</p><p class="m">Documental. Córdoba, Argentina, 2026. 68 minutos. ATP.</p>
+<div class="fila"><a class="bt" href="https://www.youtube.com/watch?v=zP1dt9tiAV0">Ver tráiler</a><a class="bt l" href="#contacto">Programar la película</a></div></div></div></section>
+
+<section class="tr" id="trailer" aria-label="Tráiler"><div class="w"><a class="play" href="https://www.youtube.com/watch?v=zP1dt9tiAV0"><img src="img/rejas.jpg" alt="Dos manos aferradas a los barrotes de una celda"><span><svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true"><path d="M0 0l30 17L0 34z"/></svg>Ver el tráiler</span></a>
+<div class="clips"><a href="https://www.youtube.com/watch?v=i_FgVB3xaro">Tráiler con subtítulos en inglés<small>2:45</small></a><a href="https://www.youtube.com/watch?v=oZ_ewKsP-_Y">Tráiler corto 1<small>0:51</small></a><a href="https://www.youtube.com/watch?v=iUWCZw9kcZs">Tráiler corto 2<small>0:57</small></a><a href="https://www.youtube.com/watch?v=sv5_aWF5Br4">Tráiler corto 5<small>0:36</small></a><a href="https://www.youtube.com/watch?v=GsUBXh4rVSI">Tráiler corto 6<small>0:28</small></a></div></div></section>
+
+<section id="pelicula" style="padding-top:24px"><div class="w dos"><div><h2>La película</h2><p class="gr" style="margin-top:28px">En agosto de 1977, el Ejército secuestra en Córdoba a Alejandro Deutsch, a su esposa Elena y a sus hijas Lilly, Betty y Susana. Para proteger a su familia, Alejandro idea un correo secreto de papeles diminutos que atraviesa los muros de la cárcel.</p>
+<details><summary>Leer la sinopsis completa</summary><p>La noche del 27 de agosto de 1977, un grupo armado irrumpe en la casa de los Deutsch, en Córdoba. Buscan a Daniel, el hijo mayor, que se salva porque su padre alcanza a avisarle por teléfono. Se llevan a Alejandro, empresario, a Elena y a las tres hijas. Pasan por los centros clandestinos Campo La Ribera y La Perla, y después por la cárcel San Martín (UP1). Los torturan con especial saña por su origen judío.</p><p>En la cárcel, Alejandro se convierte en estratega. Con un hilo y una media lanza cartas hacia la ventana de los presos comunes; las visitas las sacan escondidas y Antonio “Cascote” Granero, pareja de una de sus hijas, las entrega. El sistema, “la paloma”, se extiende a otros presos políticos.</p><p>Afuera, el caso llega al <cite>Buenos Aires Herald</cite> y al presidente estadounidense Jimmy Carter, que intercede ante Videla. La familia se reencuentra en el exilio, en Estados Unidos. Casi cinco décadas después, las hijas vuelven sobre esos papeles.</p></details></div>
+<dl class="fi"><dt>Dirección</dt><dd>Luciana Dadone y Andrés Dunayevich</dd><dt>Guion</dt><dd>Mariano Cognigni</dd><dt>Producción</dt><dd>El Camboyano Producciones</dd><dt>Testimonios</dt><dd>Liliana, Betty y Susana Deutsch, Antonio “Cascote” Granero y David Andenmatten</dd><dt>Fotografía</dt><dd>Sergio Dotta</dd><dt>Montaje</dt><dd>Juliana Marcos</dd><dt>Música</dt><dd>Jerónimo Piazza</dd><dt>Ilustración</dt><dd>Sebastián Carignano</dd><dt>Duración</dt><dd>68 minutos</dd><dt>Idioma</dt><dd>Español</dd><dt>Copias</dt><dd>4K, color, 16:9. DCP y H.264</dd><dt>Título internacional</dt><dd>Papers of Memory</dd></dl></div></section>
+
+<section class="pa" id="papeles"><div class="w"><h2>Los papeles que salieron de la cárcel</h2><p class="gr">Escribir una carta podía ser motivo de tortura o desaparición. Alejandro escribió y pintó igual, en el papel que tenía a mano.</p>
+<div class="pp"><button class="vuelta" id="vuelta" aria-pressed="false" aria-label="Dar vuelta el dibujo"><span class="hoja"><img src="img/bolsos.jpg" alt="Acuarela de Alejandro Deutsch: bolsos y ropa colgados en la pared de una celda"><img src="img/dorso.jpg" alt="Dorso del dibujo: una marquilla de cigarrillos 43 con la frase manuscrita Bolsos de esperanzas para irse"></span></button>
+<div><h3>Bolsos (de esperanzas) para irse</h3><p>De un lado, los bolsos de los presos, colgados y listos. Del otro, la marquilla de cigarrillos donde está pintado.</p><button class="bt" id="girar">Dar vuelta el papel</button></div></div>
+<div class="como"><div><h3>El soporte</h3><p>El reverso de las marquillas y el papel de cigarrillo, tan chico que se podía esconder.</p></div><div><h3>El color</h3><p>Óxido de los barrotes, pintura descascarada de las paredes, restos de comida y pasta dental.</p></div><div><h3>La paloma</h3><p>Un hilo y una media llevaban las cartas hasta la ventana de los presos comunes. Las visitas las sacaban escondidas.</p></div></div>
+<div class="n"><h3>Mirarlos de cerca</h3><div><button class="bt" id="ant" aria-label="Anterior">←</button><button class="bt" id="sig" aria-label="Siguiente">→</button></div></div></div>
+<div class="tira" id="tira" tabindex="0" aria-label="Papeles y cartas">
+<figure><button class="z"><img src="img/autorretrato.jpg" alt="Acuarela de un hombre sentado, dibujando sobre sus piernas"></button><figcaption>Autorretrato. Alejandro Deutsch</figcaption></figure>
+<figure><button class="z"><img src="img/carta.jpg" alt="Una mano sostiene una carta cubierta de letra diminuta"></button><figcaption>Carta escrita en la cárcel. Fotograma de la película</figcaption></figure>
+<figure><button class="z"><img src="img/papel.jpg" alt="Dos manos despliegan una tira de papel manuscrita"></button><figcaption>Papel manuscrito. Fotograma de la película</figcaption></figure>
+<figure><button class="z"><img src="img/bolsos.jpg" alt="Acuarela de bolsos colgados"></button><figcaption>Bolsos (de esperanzas) para irse. Alejandro Deutsch</figcaption></figure></div></section>
+
+<section class="ci puntos"><div class="w"><blockquote>“A pesar de los días grises que de vez en cuando tengo, no estoy vencido ni derrotado.”</blockquote><p>Alejandro Deutsch, en una carta escrita en la cárcel</p></div></section>
+
+<section class="hi" id="historia"><div class="w"><h2>Una familia de Córdoba, 1977</h2><ol>
+<li class="es"><img loading="lazy" src="img/telefono.jpg" alt="Ilustración: un hombre habla por teléfono en su casa, de noche"><div><h3>La llamada</h3><p>Noche del 27 de agosto. Un grupo armado busca a Daniel, el hijo mayor. Su padre alcanza a avisarle por teléfono, y se salva.</p></div></li>
+<li class="es"><img loading="lazy" src="img/casa.jpg" alt="Ilustración: policías sacan de una casa a una familia con los ojos vendados, frente a un Ford Falcon"><div><h3>El secuestro</h3><p>Se llevan a Alejandro, a Elena y a las tres hijas. Pasan por Campo La Ribera y La Perla.</p></div></li>
+<li class="es"><img loading="lazy" src="img/camion.jpg" alt="Ilustración: detenidos con los ojos vendados sentados en la caja de un camión"><div><h3>La cárcel</h3><p>En septiembre trasladan a las mujeres a la cárcel San Martín, la UP1. Alejandro también queda preso ahí, y empieza a escribir.</p></div></li></ol>
+<div class="li"><div><h3>1977</h3><p>En octubre liberan a Elena y a dos de las hijas. En noviembre, Jimmy Carter le escribe a Videla por el caso.</p></div><div><h3>1978</h3><p>Liberan a Alejandro en marzo. En septiembre, él y Liliana viajan al exilio en Estados Unidos.</p></div><div><h3>1985</h3><p>La madre y las hijas declaran en el Juicio a las Juntas. Años después, la familia atestigua en la megacausa La Perla.</p></div><div><h3>2016</h3><p>Estados Unidos desclasifica documentos que incluyen la carta de Carter.</p></div></div></div></section>
+
+<section class="ga" id="galeria"><div class="w"><h2>Imágenes</h2><div class="mo">
+<button class="z a"><img loading="lazy" src="img/pabellon.jpg" alt="Las tres hermanas Deutsch, de pie al fondo de un pabellón de la cárcel abandonada"></button><button class="z"><img loading="lazy" src="img/celda.jpg" alt="Las hermanas Deutsch se abrazan en una celda azul"></button><button class="z"><img loading="lazy" src="img/pared.jpg" alt="Inscripción en una pared: Hija feliz cumpleaños, AD"></button>
+<button class="z m"><img loading="lazy" src="img/hermanas.jpg" alt="Retrato de las tres hermanas Deutsch durante el rodaje"></button><button class="z m"><img loading="lazy" src="img/campo.jpg" alt="Ilustración: soldados y detenidos junto a un camión, frente a un edificio blanco"></button></div></div></section>
+
+<section class="eq" id="equipo"><div class="w"><h2>Quiénes la hacen</h2><ul>
+<li><details><summary><h3>Luciana Dadone</h3><strong>Dirección</strong><i aria-hidden="true"></i></summary><p>Dirige documentales sociales y programas de televisión desde 2011. Es docente universitaria.</p></details></li>
+<li><details><summary><h3>Andrés Dunayevich</h3><strong>Dirección y producción general</strong><i aria-hidden="true"></i></summary><p>Periodista y realizador, dirige El Camboyano Producciones. Con Dadone codirigió Brujas del Cordobazo (2022).</p></details></li>
+<li><details><summary><h3>Mariana Schneider</h3><strong>Producción general y dirección de arte</strong><i aria-hidden="true"></i></summary><p>Hizo la curaduría de la muestra en el Museo Caraffa.</p></details></li>
+<li><div class="fr"><h3>Juliana Marcos</h3><strong>Asistencia de dirección, coordinación de posproducción y montaje</strong></div></li>
+<li><div class="fr"><h3>Sergio Dotta</h3><strong>Dirección de fotografía</strong></div></li>
+<li><div class="fr"><h3>Agustín Vargas</h3><strong>Producción ejecutiva</strong></div></li>
+<li><details><summary><h3>Mariano Cognigni</h3><strong>Guion y asesoramiento de contenidos</strong><i aria-hidden="true"></i></summary><p>Encontró los dibujos y las cartas en la casa de los Deutsch y acercó la historia.</p></details></li>
+<li><div class="fr"><h3>Jerónimo Piazza</h3><strong>Música original</strong></div></li>
+<li><details><summary><h3>Sebastián Carignano</h3><strong>Dibujo, ilustración y pack gráfico</strong><i aria-hidden="true"></i></summary><p>Sus dibujos formaron parte de la muestra en el Museo Caraffa.</p></details></li>
+<li><details><summary><h3>Vanesa Tolosa</h3><strong>Asistencia de ilustraciones</strong><i aria-hidden="true"></i></summary><p>Trabajó en las ilustraciones que se animaron en la película.</p></details></li>
+</ul>
+<dl class="eqr"><div><dt>Sonido directo</dt><dd>Juan Manuel Yeri Racig</dd></div><div><dt>Posproducción de sonido</dt><dd>Esteban Rossi Costilla</dd></div><div><dt>Cámaras</dt><dd>Sebastián Cáceres y Lisandro Cruz Morena</dd></div><div><dt>Animación</dt><dd>Fernando Mercado</dd></div><div><dt>Color</dt><dd>Guido Tomeo (AAC), Boreal Color Studio</dd></div></dl></div></section>
+
+<section id="prensa"><div class="w re"><div><h2>Recorrido</h2><ul><li><strong>18 y 25 de marzo de 2026</strong>Estreno y segunda función. Centro Cultural Córdoba</li><li><strong>19 de marzo al 14 de junio de 2026</strong>Muestra Papeles de la Memoria. Museo Emilio Caraffa</li><li><strong>28 de abril de 2026</strong>Una película y dos muestras. Centro Cultural Córdoba y Museo Caraffa</li></ul></div>
+<div><h2>En la prensa</h2><ul><li><a href="https://www.perfil.com/noticias/cordoba/papeles-de-la-memoria-el-arte-como-salvoconducto-en-el-horror-de-la-dictadura.phtml"><strong>Perfil Córdoba</strong>El arte como salvoconducto en el horror de la dictadura</a></li><li><a href="https://www.cba24n.com.ar/espectaculos/-papeles-de-la-memoria---documental-y-muestra-recuperan-la-resistencia-de-la-familia-deutsch-durante-la-dictadura_a69b15b359c49b1d696429d99"><strong>Cba24n</strong>Documental y muestra recuperan la resistencia de la familia Deutsch</a></li><li><a href="https://www.tierramedia.com.ar/l/papeles-de-la-memoria/"><strong>Tierra Media</strong>Papeles de la memoria, por Andrés Dunayevich</a></li><li><a href="https://www.youtube.com/watch?v=FRKYMYX6f84"><strong>Canal 10, SRT</strong>24M: la historia de resistencia de una familia</a></li></ul></div></div></section>
+
+<section class="ki puntos" id="kit"><div class="w dos"><div><h2>Kit de prensa</h2><p class="gr" style="margin-top:20px">Material para medios, salas y festivales. Las descargas están en preparación.</p><ul><li><b>Textos</b>Gacetilla, sinopsis, ficha y biografías</li><li><b>Logotipo</b>Vector, blanco y negro</li><li><b>Afiches</b>Impresión, pantalla y redes</li><li><b>Fotos e ilustraciones</b>Selección en alta, con créditos</li><li><b>Video</b>Tráiler y recortes</li></ul></div>
+<button class="z"><img loading="lazy" src="img/afiche.jpg" alt="Afiche de Papeles de la Memoria"></button></div></section>
+
+<section class="co" id="contacto"><div class="w"><h2>Llevá la película a tu sala, tu pantalla o tu medio</h2><div class="dos"><div><p class="gr">La película completa se envía a pedido, con contraseña, a programadores, festivales y prensa.</p><a class="bt" href="https://www.instagram.com/papeles.de.la.memoria/">Instagram de la película</a></div></div></div></section>
+</main>
+<footer><div class="w"><img src="img/logo.svg" alt="" width="93" height="56"><p>El Camboyano Producciones. Con apoyo del Polo Audiovisual Córdoba, el Centro Cultural Córdoba, el Museo Emilio Caraffa y aportes privados de Estados Unidos.</p><p>Ilustraciones: Sebastián Carignano. Dibujos y cartas: Alejandro Deutsch, familia Deutsch.</p></div></footer>
+<dialog id="visor" aria-label="Imagen ampliada"><form method="dialog"><button class="bt">Cerrar</button></form><img id="grande" alt=""><p id="pie"></p></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),v=$('vuelta'),t=$('tira'),d=$('visor');
+const girar=()=>v.setAttribute('aria-pressed',v.getAttribute('aria-pressed')!=='true');
+v.onclick=girar;$('girar').onclick=girar;
+const mover=s=>t.scrollBy({left:s*(t.firstElementChild.offsetWidth+28)});
+$('ant').onclick=()=>mover(-1);$('sig').onclick=()=>mover(1);
+for(const b of document.querySelectorAll('.z'))b.onclick=()=>{const i=b.querySelector('img');$('grande').src=i.src;$('grande').alt=i.alt;$('pie').textContent=b.parentElement.querySelector('figcaption')?.textContent||i.alt;d.showModal()};
+d.onclick=e=>{if(e.target===d)d.close()};
+}
+</script>
+</body>
+</html>
