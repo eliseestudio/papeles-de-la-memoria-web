@@ -75,6 +75,12 @@ blockquote{font-size:clamp(34px,5.4vw,76px);line-height:.98;font-weight:800;font
 .li{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(56px,7vw,104px);padding:24px 0 clamp(64px,9vw,136px);border-top:3px solid var(--h)}.li h3{color:var(--h);margin-bottom:8px}
 /* galería */
 .ga{padding-top:0}.mo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;margin-top:36px}.mo .z{grid-column:span 4}.mo .z img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover}.mo .a{grid-column:span 8;grid-row:span 2}.mo .a img{aspect-ratio:auto}.mo .m{grid-column:span 6}
+/* muestra */
+.mu{background:var(--no)}.mu h2{color:var(--cl)}.mu>.w>.dos{align-items:end}
+.gm{margin-top:clamp(52px,6vw,88px);border-top:3px solid var(--cl);padding-top:22px}.tx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:10px clamp(24px,4vw,56px)}.tx p{max-width:58ch}
+.col{display:flex;gap:clamp(14px,2vw,28px);align-items:flex-start;margin-top:28px}.col figure{flex:var(--r) 1 0}.col .z img{width:100%}.col figcaption{color:var(--cl)}
+.ul{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,56px)}.ul .tx{display:block}.ul p{margin-top:14px}.ul .col{margin-top:0}
+header .bt.l{color:var(--b)}header .bt.l:hover{color:#000}header .bt+.bt{margin-left:-14px}
 /* equipo */
 .eq{background:var(--h);color:#000}.eq ul{margin-top:40px;border-top:3px solid #000}.eq li{border-bottom:1px solid #0006}.eq h3{font-size:clamp(28px,3.4vw,46px)}
 .eq details{margin:0;border:0}.eq summary,.fr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr) 24px;gap:4px 32px;align-items:center;padding:16px 0;list-style:none;font-weight:400}.eq summary::-webkit-details-marker{display:none}
@@ -89,11 +95,14 @@ blockquote{font-size:clamp(34px,5.4vw,76px);line-height:.98;font-weight:800;font
 .co{background:var(--no)}.co h2{color:var(--cl)}.co .dos{margin-top:32px}.co .bt{margin-top:20px}
 footer{border-top:1px solid #353948;padding:32px 0 48px;color:var(--g);font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:center;justify-content:space-between}footer img{height:56px}footer p{max-width:62ch}
 dialog{border:0;padding:0;background:none;color:#fff;max-width:min(1500px,96vw);max-height:96vh;margin:auto}dialog::backdrop{background:#000e}dialog img{max-height:82vh;width:auto;margin:auto}dialog p{padding:12px 0;font-size:16px}dialog form{position:sticky;top:0;text-align:right;padding-bottom:8px}
+@media(max-width:990px){header nav{display:none}}
 @media(max-width:900px){
 header nav{display:none}.hero .w,.dos,.ki .dos,.pp,.re{grid-template-columns:minmax(0,1fr)}
 .hero{min-height:0;padding-top:58vw}.hero>img{height:auto;aspect-ratio:1.12;object-position:58% 0}.hero::before{inset:40vw 0 auto;height:44vw}
 .clips{grid-template-columns:repeat(2,minmax(0,1fr))}.clips a,.clips a+a{padding:14px 12px}.clips a:first-child{grid-column:span 2}.play img{aspect-ratio:4/3}
 .como,.li{grid-template-columns:minmax(0,1fr)}.li{gap:26px}.eq summary,.fr{grid-template-columns:minmax(0,1fr) 24px}.eq strong{grid-row:2}.eq i{grid-area:1/2/3/3}.eq details p{padding:0 40px 20px 0}
+.tx,.ul{grid-template-columns:minmax(0,1fr)}.mu>.w>.dos{gap:24px}.col{flex-wrap:wrap}.gm:not(.ul) .col figure{flex:1 1 40%}.gm:not(.ul) .col figure:nth-child(1),.gm:nth-of-type(3) .col figure{flex-basis:100%}
+header .w{gap:18px}header .bt{padding:0 13px;font-size:15px}header .bt+.bt{margin-left:-10px}
 .mo .z,.mo .m{grid-column:span 6}.mo .a{grid-column:span 12}.ki .z{max-width:300px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -102,7 +111,7 @@ header nav{display:none}.hero .w,.dos,.ki .dos,.pp,.re{grid-template-columns:min
 <body>
 <header><div class="w"><a href="#inicio"><img src="img/logo.svg" alt="Papeles de la Memoria, inicio" width="63" height="38"></a>
 <nav aria-label="Principal"><a href="#trailer">Tráiler</a><a href="#pelicula">La película</a><a href="#papeles">Los papeles</a><a href="#historia">La historia</a><a href="#prensa">Prensa</a><a href="#contacto">Contacto</a></nav>
-<a class="bt" href="#kit">Kit de prensa</a></div></header>
+<a class="bt l" href="#muestra">Muestra</a><a class="bt" href="#kit">Kit de prensa</a></div></header>
 <main>
 <section class="hero" id="inicio"><img src="img/falcon.jpg" alt="Ilustración: una familia con los ojos vendados, vista desde atrás, dentro de un auto de noche" fetchpriority="high">
 <div class="w"><h1><img src="img/logo.svg" alt="Papeles de la Memoria" width="600" height="361"></h1>
@@ -138,6 +147,22 @@ header nav{display:none}.hero .w,.dos,.ki .dos,.pp,.re{grid-template-columns:min
 <section class="ga" id="galeria"><div class="w"><h2>Imágenes</h2><div class="mo">
 <button class="z a"><img loading="lazy" src="img/pabellon.jpg" alt="Las tres hermanas Deutsch, de pie al fondo de un pabellón de la cárcel abandonada"></button><button class="z"><img loading="lazy" src="img/celda.jpg" alt="Las hermanas Deutsch se abrazan en una celda azul"></button><button class="z"><img loading="lazy" src="img/pared.jpg" alt="Inscripción en una pared: Hija feliz cumpleaños, AD"></button>
 <button class="z m"><img loading="lazy" src="img/hermanas.jpg" alt="Retrato de las tres hermanas Deutsch durante el rodaje"></button><button class="z m"><img loading="lazy" src="img/campo.jpg" alt="Ilustración: soldados y detenidos junto a un camión, frente a un edificio blanco"></button></div></div></section>
+
+<section class="mu" id="muestra"><div class="w"><div class="dos"><h2>Llevá la muestra a tu espacio</h2><div><p class="gr">La muestra reúne los papeles que se rescataron de la cárcel y los dibujos creados para la película. Se puede pedir para museos, centros culturales, universidades, escuelas y espacios de memoria.</p><div class="fila"><a class="bt" href="https://www.instagram.com/papeles.de.la.memoria/">Pedir la muestra por Instagram</a></div></div></div>
+<div class="gm"><div class="tx"><h3>Cartas y documentos</h3><p>Cartas escritas a mano en la cárcel, en papeles mínimos. Se exhiben originales o copias.</p></div><div class="col">
+<figure style="--r:1.736"><button class="z"><img loading="lazy" src="img/carta-3.jpg" width="1500" height="864" alt="Papel pequeño y rasgado, escrito a mano con tinta azul"></button><figcaption>Carta escrita en la cárcel</figcaption></figure>
+<figure style="--r:0.771"><button class="z"><img loading="lazy" src="img/carta-1.jpg" width="1336" height="1732" alt="Hoja escrita de borde a borde con letra muy chica, en castellano y en húngaro"></button><figcaption>Carta de Alejandro Deutsch</figcaption></figure>
+<figure style="--r:1.564"><button class="z"><img loading="lazy" src="img/carta-2.jpg" width="1248" height="798" alt="Papel con los bordes rasgados que empieza: Queridos míos, no quiero que estén tristes"></button><figcaption>Fragmento de una carta del 5 de julio de 1978</figcaption></figure>
+</div></div>
+<div class="gm"><div class="tx"><h3>Dibujos de Alejandro Deutsch</h3><p>Dibujos originales, en tinta y color sobre papel, hechos durante el cautiverio.</p></div><div class="col">
+<figure style="--r:0.584"><button class="z"><img loading="lazy" src="img/ventana.jpg" width="993" height="1700" alt="Dibujo: presos trepados a una ventana con rejas y otros sentados en el piso"></button><figcaption>Alejandro Deutsch</figcaption></figure>
+<figure style="--r:1.780"><button class="z"><img loading="lazy" src="img/requisa.jpg" width="1600" height="899" alt="Dibujo: presos de cara a la pared, con las manos en alto, mientras los guardias los revisan"></button><figcaption>Alejandro Deutsch</figcaption></figure>
+<figure style="--r:0.713"><button class="z"><img loading="lazy" src="img/vendado.jpg" width="1141" height="1600" alt="Dibujo: una figura con la cabeza y el cuerpo envueltos en vendas azules"></button><figcaption>Alejandro Deutsch</figcaption></figure>
+</div></div>
+<div class="gm ul"><div class="tx"><h3>Ilustraciones de la película</h3><p>El trabajo de Sebastián Carignano para el documental: ilustraciones, bocetos, notas y pruebas. Estos dos paneles se imprimieron para el Museo Caraffa.</p><p>La muestra estuvo en el Museo Emilio Caraffa, en Córdoba, del 19 de marzo al 14 de junio de 2026, con curaduría de Mariana Schneider.</p></div><div class="col">
+<figure style="--r:0.666"><button class="z"><img loading="lazy" src="img/panel-1.jpg" width="1181" height="1772" alt="Panel ilustrado: el secuestro de la familia, un Ford Falcon, fotos de referencia y bocetos de la casa"></button><figcaption>Panel de proceso. Sebastián Carignano</figcaption></figure>
+<figure style="--r:0.666"><button class="z"><img loading="lazy" src="img/panel-2.jpg" width="1181" height="1772" alt="Panel de bocetos con notas a mano: el interior del Falcon, un traslado y escenas de la cárcel"></button><figcaption>Panel de bocetos. Sebastián Carignano</figcaption></figure>
+</div></div></div></section>
 
 <section class="eq" id="equipo"><div class="w"><h2>Quiénes la hacen</h2><ul>
 <li><details><summary><h3>Luciana Dadone</h3><strong>Dirección</strong><i aria-hidden="true"></i></summary><p>Dirige documentales sociales y programas de televisión desde 2011. Es docente universitaria.</p></details></li>
